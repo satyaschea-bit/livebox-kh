@@ -1,0 +1,1 @@
+const btn=document.getElementById('menuBtn');const links=document.getElementById('navLinks');if(btn){btn.addEventListener('click',()=>links.classList.toggle('show'))}links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('show')));
